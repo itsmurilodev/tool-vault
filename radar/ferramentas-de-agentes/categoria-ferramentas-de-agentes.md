@@ -63,6 +63,7 @@ flowchart LR
 | RTK | ⏳ avaliar | Testes e linters ruidosos em sessão autônoma | [[rtk]] |
 | Graphify | ⏳ avaliar | Codebase acima de ~30 mil linhas | [[graphify]] |
 | Graphiti | ⏳ avaliar | Agente com memória de longo prazo (ex.: copiloto do AsyncHub) | [[graphiti]] |
+| Craft Anything | ⏳ avaliar | Migrar site legado de cliente que é dono dele (Clean room); nunca clonar terceiro | [[craft-anything]] |
 | github-issue-creator | ⏳ avaliar | Triagem de bugs de terceiros tomando tempo | [[github-issue-creator]] |
 | agent-browser | ⛔ evitar | Playwright cobre melhor | [[agent-browser]] |
 | find-skills (auto-instalação de skills) | ⛔ evitar | Nunca pelo agente; só o humano pesquisando | [[find-skills]] |

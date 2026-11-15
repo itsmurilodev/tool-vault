@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Plataformas de agentes"
-resumo: "Página-guia de onde os agentes rodam: worktree local, Claude Code na nuvem, claude-code-action no GitHub, e as plataformas da Cursor e da xAI (Cloud Agents, Grok Bot) que ficam fora por redundância e risco."
+resumo: "Página-guia de onde e como os agentes rodam: worktree local, Claude Code na nuvem, claude-code-action no GitHub, orquestradores em duas camadas (mesa de trabalho: Maestri em teste, Orca em avaliação; bots assíncronos: OpenMausBot em teste, Grok Bot em avaliação) e o Cursor Cloud Agents, fora por redundância."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/plataformas-de-agentes, categoria, agentes]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-15
 ---
 
 # Plataformas de agentes
@@ -32,9 +32,16 @@ flowchart TD
     subgraph GH["GitHub"]
         ACT["claude-code-action<br/>(issue com label)"]
     end
+    subgraph ORQ["Orquestradores (escolha 1)"]
+        MA["Maestri (testar)"]
+        OR["Orca (avaliar)"]
+    end
+    subgraph BOTS["Bots assíncronos (escolha 1)"]
+        OM["OpenMausBot (testar)"]
+        GB["Grok Bot (avaliar)"]
+    end
     subgraph FORA["Fora do stack hoje"]
         CUR["Cursor Cloud Agents"]
-        GB["Grok Bot"]
     end
 ```
 
@@ -42,10 +49,13 @@ flowchart TD
 
 | Plataforma | Radar | Quando usar | Ficha |
 | --- | --- | --- | --- |
+| Maestri | 🧪 testar | Papéis que conversam (implementa + revisa) ou experimento num floor isolado; orquestrador único | [[maestri]] |
+| Orca | ⏳ avaliar | Só se o Maestri não bastar: Windows/Linux, open source, issue → worktree, celular | [[orca]] |
+| OpenMausBot | 🧪 testar | Delegar pelo chat ou celular (código que volta como PR, vídeo, suporte, rotina), com nível Ask | [[openmausbot]] |
 | Claude Code na nuvem | ⏳ avaliar | 2+ tarefas verificando o app ao mesmo tempo, ou tarefa longa com você fora | [[claude-code-na-nuvem]] |
 | claude-code-action | ⏳ avaliar | Agente disparado por issue quando **você** aplica a label | [[claude-code-action]] |
 | Cursor Cloud Agents | ⛔ evitar | Só se a Cursor virar seu ambiente principal | [[cursor-cloud-agents]] |
-| Grok Bot | ⛔ evitar | Só com time maior e computador compartilhado sem logins sensíveis | [[grok-bot]] |
+| Grok Bot | ⏳ avaliar | Plano B do OpenMausBot: código delegado que precisa rodar com o Mac desligado | [[grok-bot]] |
 
 ## 🧭 Como decidir onde rodar
 
@@ -62,5 +72,6 @@ flowchart TD
 ## 🔗 Análises da categoria
 
 - [[agentes-em-nuvem-vs-worktrees]]: comparação completa entre local e nuvem.
+- [[orquestradores-de-agentes]]: as três camadas de orquestração (nativo, código, assistente pessoal) e qual usar quando.
 - [[portless]]: domínios locais por serviço, que resolve portas em worktree.
 - Voltar ao [[catalogo-do-radar]] · [[como-usar-o-radar]]
