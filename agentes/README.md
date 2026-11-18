@@ -15,13 +15,14 @@ Formato de skill: [CLAUDE.md](../CLAUDE.md) (seção Convenções) e o modelo [s
 
 <!-- INICIO:SKILLS (gerado por scripts/gerar-indices.py — não editar à mão) -->
 
-### Suas skills (14)
+### Suas skills (15)
 
 | Skill | Quando dispara |
 | --- | --- |
 | [clean-code](skills/clean-code/SKILL.md) | Aplica o padrão pessoal de código do usuário com foco em NOMENCLATURA — nomes que revelam intenção, identificadores em PT-BR sem acento, verbo em função, booleano como pergunta, l… |
 | [context7](skills/context7/SKILL.md) | Consulta documentação oficial versionada e snippets de código atualizados utilizando o Context7 (servidor MCP ou CLI ctx7 da Upstash). Elimina alucinações de APIs, métodos depreci… |
 | [decisao-arquitetural](skills/decisao-arquitetural/SKILL.md) | Ajuda a tomar e registrar decisões técnicas/arquiteturais não-triviais usando o formato de Architecture Decision Record (ADR): esclarecer restrições reais antes de propor solução,… |
+| [documentos-pre-codigo](skills/documentos-pre-codigo/SKILL.md) | Garante que todo projeto novo ou módulo novo tenha, antes da primeira linha de código, os 6 documentos obrigatórios: PRD, fluxo do app, UI/UX, TRD, esquema back-end e plano de imp… |
 | [grill-me](skills/grill-me/SKILL.md) | Questiona uma ideia até ela ficar consistente: pergunta, espera a resposta, pergunta de novo, e só resume o que entendeu e pede confirmação antes de aplicar qualquer coisa. Usar S… |
 | [heuristicas-nielsen](skills/heuristicas-nielsen/SKILL.md) | Aplica e avalia as 10 Heurísticas de Usabilidade de Nielsen (visibilidade do status, correspondência com o mundo real, controle do usuário, consistência, prevenção de erros, recon… |
 | [impeccable-ui](skills/impeccable-ui/SKILL.md) | Aplica as 59 regras determinísticas e comandos de design do Impeccable para eliminar 'AI slop' (gradientes roxo/azul clichês, cards aninhados, contraste ruim) e garantir interface… |
