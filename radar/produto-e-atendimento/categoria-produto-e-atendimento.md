@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Produto & Atendimento"
-resumo: "Página-guia de ferramentas open source que tocam os produtos da Async: Chatwoot (inbox omnichannel, decisão de construir ou integrar no AsyncHub) e Cal.diy (referência de código para o Encaixe)."
+resumo: "Página-guia de ferramentas open source que tocam os produtos da Async: Chatwoot (inbox omnichannel, decisão de construir ou integrar no AsyncHub) Cal.diy (referência de código para o Encaixe) e Ever Gauzy (referência de modelo de dados comercial para o AsyncHub)."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/produto-e-atendimento, categoria, produto]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-19
 ---
 
 # Produto & Atendimento
@@ -39,6 +39,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | Chatwoot | ⏳ avaliar | Antes de começar o inbox do AsyncHub: entra no ADR | [[chatwoot]] |
 | Cal.diy | ✅ adotar, como referência | Ao implementar ou depurar horários e fuso no Encaixe | [[cal-diy]] |
+| Ever Gauzy | ⏳ avaliar, como referência | Ao especificar pipeline, propostas e faturamento do AsyncHub | [[ever-gauzy]] |
 
 ## 🔗 Relacionados
 

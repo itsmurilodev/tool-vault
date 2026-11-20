@@ -1,6 +1,6 @@
 ---
 titulo: "Orquestradores de agentes — Maestri, OpenMausBot, Grok Bot, Orca e qual usar em cada frente"
-resumo: "Os orquestradores se dividem pelo modo de trabalho, não pelo tipo de tarefa: nativo do Claude Code, mesa de trabalho síncrona no Mac (Maestri, Orca, Conductor, Paradev) e bots assíncronos pelo chat (OpenMausBot, Grok Bot, OpenClaw), que também fazem código. Guia por frente: código, vídeo, suporte e rotina."
+resumo: "Os orquestradores se dividem pelo modo de trabalho, não pelo tipo de tarefa: nativo do Claude Code, mesa de trabalho síncrona no Mac (Maestri, Orca, Conductor, Paradev) e bots assíncronos pelo chat (OpenMausBot, Grok Bot, OpenBot, OpenClaw), que também fazem código. Guia por frente: código, vídeo, suporte e rotina."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/plataformas-de-agentes, agentes, orquestracao, comparacao, produtividade]
@@ -108,6 +108,9 @@ flowchart TD
 - **Paradev** (ex-Superset, `superset-sh/superset`, MIT, ~16 mil estrelas): worktree por tarefa, revisão e PR no app; automações e acesso remoto no Pro. Mesmo papel do Maestri.
 - **Claude Squad** (`smtg-ai/claude-squad`, AGPL-3.0, ~8,8 mil estrelas): TUI com tmux e worktree, a opção mais leve.
 - **Vibe Kanban** (`BloopAI/vibe-kanban`): **anunciou encerramento**. Não adote.
+- **OpenBot** — dois projetos com o mesmo nome:
+  - [[openbot-nightly]] (openbot.run, ⛔ evitar): concorre direto com o OpenMausBot e roda 12 CLIs (Codex, Claude Code, Grok, Cursor…), mas todo agente fica em acesso total sem confirmação, e a licença PolyForm Noncommercial cobra pelo uso da Async.
+  - [[openbot-copilotkit]] (open.bot, ⏳ avaliar): template MIT de "colegas de IA" com política, aprovação e auditoria para empresas, que usa chave de API. Serve para projeto de cliente, não para a sua produtividade.
 - **OpenClaw** (`openclaw/openclaw`, MIT, ~394 mil estrelas): assistente que responde em WhatsApp, Telegram, Slack e outros. Concorre com o OpenMausBot. Segurança e permissões não avaliadas.
 
 ## ✅ Como aplicar agora
@@ -115,7 +118,7 @@ flowchart TD
 1. **Mesa de trabalho:** teste o Maestri num projeto real com implementador + revisor (passo a passo em [[maestri]]).
 2. **Bots:** teste o OpenMausBot com dois bots, "Dev" (repo do Encaixe ou do site) e "Editor" (pasta `05-Editor`), nível **Ask**. Compare com o que você já fazia no Grok Bot.
 3. Depois de 2 semanas, fique com **um** de cada camada e registre o porquê na ficha (vira `adotar` ou cai).
-4. Não instale Orca, Conductor, Paradev, Claude Squad nem OpenClaw durante o teste.
+4. Não instale Orca, Conductor, Paradev, Claude Squad, OpenBot nem OpenClaw durante o teste.
 
 ## 🔗 Ver também
 
@@ -125,6 +128,7 @@ flowchart TD
 
 - Maestri: [site](https://www.themaestri.app/en), [docs](https://www.themaestri.app/en/docs), [termos](https://www.themaestri.app/en/terms).
 - OpenMausBot: [README e docs](https://github.com/milind-soni/OpenMausBot) (`approval-levels.md`, `files.md`, `cursor.md`).
+- OpenBot: [nightly-labs/openbot](https://github.com/nightly-labs/openbot), [openbot.run/pricing](https://openbot.run/pricing), [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot), [open.bot/pricing](https://open.bot/pricing).
 - Grok Bot: [docs da xAI](https://docs.x.ai/grok-bot/overview).
 - Orca: [stablyai/orca](https://github.com/stablyai/orca), [docs](https://orca.dev/docs/cli/orchestration).
 - Conductor: [conductor.build](https://www.conductor.build). Paradev: [superset-sh/superset](https://github.com/superset-sh/superset). Claude Squad: [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad). Vibe Kanban: [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban). OpenClaw: [openclaw/openclaw](https://github.com/openclaw/openclaw).

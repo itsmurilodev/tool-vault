@@ -55,6 +55,8 @@ flowchart TD
 | Claude Code na nuvem | ⏳ avaliar | 2+ tarefas verificando o app ao mesmo tempo, ou tarefa longa com você fora | [[claude-code-na-nuvem]] |
 | claude-code-action | ⏳ avaliar | Agente disparado por issue quando **você** aplica a label | [[claude-code-action]] |
 | Cursor Cloud Agents | ⛔ evitar | Só se a Cursor virar seu ambiente principal | [[cursor-cloud-agents]] |
+| OpenBot (CopilotKit) | ⏳ avaliar | Cliente que quer colegas de IA internos com política, aprovação e auditoria (white-label) | [[openbot-copilotkit]] |
+| OpenBot (Nightly Labs) | ⛔ evitar | Só se o OpenMausBot falhar, num VPS isolado e com licença comercial | [[openbot-nightly]] |
 | Grok Bot | ⏳ avaliar | Plano B do OpenMausBot: código delegado que precisa rodar com o Mac desligado | [[grok-bot]] |
 
 ## 🧭 Como decidir onde rodar

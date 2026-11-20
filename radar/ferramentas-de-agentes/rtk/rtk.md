@@ -1,16 +1,16 @@
 ---
 titulo: "RTK (Rust Token Killer) — Otimização e Filtragem de Saída CLI para Agentes de IA"
-resumo: "Proxy CLI de alta performance em Rust que comprime saídas de terminal (git, testes, linters) em 60-90% antes da injeção no contexto do LLM."
+resumo: "Avaliar se filtrar logs do Editor reduz tokens medidos sem esconder erros. FFmpeg e Whisper ainda precisam de um teste A/B."
 tipo: conceito
 dominio: radar
 tags: [murilo/ia, agentes, engenharia-de-contexto, otimizacao, ferramentas, terminal, rust]
 status: ativo
-atualizado: 2026-08-28
+atualizado: 2026-11-19
 # radar (lido por gerar-indices.py e por agentes)
 radar: avaliar
 categoria: ferramentas-de-agentes
 natureza: ferramenta
-quando_usar: "Sessões autônomas que rodam testes e linters repetidamente com saída ruidosa (TDD, monorepo, eslint/ruff verboso)."
+quando_usar: "Sessões com saída repetitiva já medida, como testes ou logs de edição, e um modo de recuperar a saída bruta."
 quando_nao_usar: "Depuração de erro de compilação sutil, em que a mensagem secundária que o filtro cortaria é justamente a pista."
 pre_requisito: "Saída de terminal medida como gasto relevante de contexto."
 ---
@@ -19,7 +19,7 @@ pre_requisito: "Saída de terminal medida como gasto relevante de contexto."
 
 ## 📌 Resumo
 
-O **RTK (Rust Token Killer)** ([rtk-ai/rtk](https://github.com/rtk-ai/rtk) / [rtk-ai.app](https://www.rtk-ai.app)) é uma ferramenta de proxy de terminal open-source (licença **Apache 2.0**) desenvolvida em Rust. Seu propósito é interceptar e comprimir a saída de comandos de linha de comando (`git`, `cargo test`, `pytest`, `npm test`, `eslint`, `docker`, etc.) antes que esses dados sejam injetados na janela de contexto de agentes de codificação (como Claude Code, Cursor, Cline, Windsurf, Gemini CLI, Google Antigravity e Copilot).
+O **RTK (Rust Token Killer)** ([rtk-ai/rtk](https://github.com/rtk-ai/rtk) / [rtk-ai.app](https://www.rtk-ai.app)) é um proxy de terminal em Rust. A edição OSS é Apache 2.0; a edição completa inclui componentes sob BUSL 1.1. Seu propósito é interceptar e comprimir a saída de comandos de linha de comando (`git`, `cargo test`, `pytest`, `npm test`, `eslint`, `docker`, etc.) antes que esses dados sejam injetados na janela de contexto de agentes de codificação (como Claude Code, Cursor, Cline, Windsurf, Gemini CLI, Google Antigravity e Copilot).
 
 No [[adocao-de-ferramenta]], o RTK é classificado como **Otimização Operacional Ad-hoc (P2)**: reduz o consumo de tokens de entrada em rotinas repetitivas de terminal com overhead mínimo (<10ms) e reversibilidade total, mas não substitui uma boa gestão da arquitetura de contexto e histórico.
 
@@ -97,9 +97,7 @@ Aplicando os critérios de [[adocao-de-ferramenta]]:
 ### 1. Realidade Prática vs. Promessas de Marketing
 * **Saída Bash vs. Fatura Total:** A redução de 60–90% divulgada pelo projeto refere-se **estritamente aos bytes de saída de comandos de terminal** (`bash output`).
 * **Diluição de Custos:** Em uma sessão real de desenvolvimento com agentes, os tokens de saída de terminal representam apenas uma fração dos tokens de entrada (ao lado de arquivos lidos pelo agente, histórico de turnos acumulados, definições de ferramentas e system prompts).
-* **Impacto Financeiro Real:** 
-  - Em sessões focadas em **leitura de código e refatoração arquitetural**: economia de **5% a 20%** no custo total.
-  - Em sessões de **TDD intensivo e resolução iterativa de testes/bugs**: economia de **30% a 50%** no custo total.
+* **Impacto financeiro no Editor:** ainda não medido. A economia de uma sessão precisa ser calculada com o uso observado do agente, mantendo o mesmo provedor, modelo, esforço e tarefa.
 
 ### 2. Riscos e Efeitos Colaterais
 * **Mascaramento de Mensagens Críticas:** Em compiladores que utilizam mensagens em múltiplos níveis (ex: notas do `rustc` borrow-checker ou erros de templates C++), uma filtragem excessiva pode omitir a linha com a dica necessária para a correção.
@@ -130,6 +128,18 @@ Aplicando os critérios de [[adocao-de-ferramenta]]:
 * **Ambientes Corporativos com Proibição de Hooks Locais:** Ambientes com auditoria estrita de processos no terminal.
 
 ---
+
+### Piloto proposto para FFmpeg e Whisper
+
+**Veredito: avaliar.** Nenhum RTK instalado. Na lista oficial consultada não encontrei filtro dedicado a FFmpeg ou whisper.cpp. A edição OSS oficial v1.2.0 para Apple Silicon tem **5.115.187 bytes** compactados. A edição completa tem **5.995.007 bytes**. Há binário arm64 sem o runtime Python. A memória em um M-series com 16 GB não foi medida. Apache 2.0 é compatível com uso comercial. O fornecedor permite uso interno em produção da edição completa, com restrições de oferta comercial do RTK ou derivados a terceiros na licença BUSL. Para o piloto, considerar a edição OSS.
+
+1. Baseline com logs ruidosos de FFmpeg e whisper.cpp em uma amostra sanitizada. Comparar com os controles nativos `-v error`, `-nostats` e `-np` onde couber. Manter diagnósticos detalhados em arquivo local quando necessários.
+2. Se ainda houver gasto relevante, testar o RTK localmente só com os mesmos comandos e dados, sem hook global, proxy ou envio de dados. Comparar saída original, modo nativo e RTK. Registrar comandos ignorados, bytes, linhas, códigos de saída, tempo e acesso ao log bruto.
+3. Criar também um caso com falha conhecida. Exigir que o filtro conserve o erro, o código de saída e os pontos de diagnóstico, como RMS, LUFS, timecodes e alertas quando pedidos. Medir tokens reais com `scripts/gasto_agentes.py` em sessões isoladas e comparáveis. `rtk gain` é uma estimativa da ferramenta. Definir como critério de piloto pelo menos 20% menos tokens de terminal que a melhor configuração nativa, sem perder nenhuma linha crítica nas amostras.
+4. Se o ganho desaparecer depois das flags nativas ou se o filtro esconder dado crítico, manter só as flags e o relatório estruturado. Guardar logs brutos no escopo privado e por tempo limitado.
+
+Fontes do piloto, consultadas em 2026-11-19: [release e binários v1.2.0](https://github.com/rtk-ai/rtk/releases/tag/v1.2.0), [edições e licença](https://github.com/rtk-ai/rtk#editions-and-licence), [comandos do projeto](https://github.com/rtk-ai/rtk/blob/develop/docs/usage/FEATURES.md) e [métricas RTK](https://github.com/rtk-ai/rtk/blob/develop/docs/guide/analytics/gain.md).
+
 
 ## 🔄 5. Desambiguação Técnica
 

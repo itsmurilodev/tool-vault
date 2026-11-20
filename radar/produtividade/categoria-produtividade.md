@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Produtividade"
-resumo: "Página-guia das ferramentas de uso pessoal e de gestão: OpenWhispr (ditado) e Cap (gravação de tela) para usar já; AppFlowy e OpenProject só com gatilho, porque somariam ao que você já tem."
+resumo: "Página-guia das ferramentas de uso pessoal e de gestão: OpenWhispr (ditado) e Cap (gravação de tela) para usar já; AppFlowy, OpenProject e Mailflare (e-mail no domínio) só com gatilho, porque somariam ao que você já tem."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/produtividade, categoria]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-19
 ---
 
 # Produtividade
@@ -41,6 +41,7 @@ flowchart TD
 | Cap | ✅ adotar | Demo para cliente, bug gravado para a issue, entrega assíncrona | [[cap]] |
 | AppFlowy | ⏳ avaliar | Só se decidir sair do Notion | [[appflowy]] |
 | OpenProject | ⏳ avaliar | Só se um cliente exigir Gantt ou horas | [[openproject]] |
+| Mailflare | ⏳ avaliar | Só se a Async precisar de várias caixas @dominio sem pagar Workspace; teste num domínio secundário | [[mailflare]] |
 
 ## 🔗 Relacionados
 

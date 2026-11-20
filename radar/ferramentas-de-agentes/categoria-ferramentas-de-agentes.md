@@ -60,7 +60,7 @@ flowchart LR
 | Playwright para agentes (CLI vs MCP) | ✅ adotar | CLI no terminal; MCP só em cliente sem shell | [[playwright-mcp]] |
 | Skill UI (padrão de UI em skill) | ✅ adotar | Gerar ou auditar tela com agente | [[skill-ui]] |
 | Caveman | ⏳ avaliar | Custo de token medido em sessão longa ou loop autônomo | [[caveman]] |
-| RTK | ⏳ avaliar | Testes e linters ruidosos em sessão autônoma | [[rtk]] |
+| RTK | ⏳ avaliar | Terminal ruidoso depois dos controles nativos, com medição de tokens e recuperação do log bruto | [[rtk]] |
 | Graphify | ⏳ avaliar | Codebase acima de ~30 mil linhas | [[graphify]] |
 | Graphiti | ⏳ avaliar | Agente com memória de longo prazo (ex.: copiloto do AsyncHub) | [[graphiti]] |
 | Craft Anything | ⏳ avaliar | Migrar site legado de cliente que é dono dele (Clean room); nunca clonar terceiro | [[craft-anything]] |

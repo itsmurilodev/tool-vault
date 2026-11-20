@@ -49,6 +49,9 @@ flowchart TD
 | HyperFrames | ⏳ avaliar | Avulso com motion graphics; concorre com o Remotion | [[hyperframes]] |
 | claude-virality-skill | ⏳ avaliar | Checklist de gancho 0–3 s para avulso de tech (TESTE no 05-Editor) | [[claude-virality-skill]] |
 | master-skills | ⏳ avaliar | Referência de revisão de EDL; não instalar | [[master-skills]] |
+| WhisperX | 🧪 testar | Segunda medição em borda de fala contestada no Editor | [[whisperx]] |
+| PySceneDetect | ⛔ evitar | Manter FFmpeg. Reavaliar com cortes anotados e falhas do filtro atual | [[pyscenedetect]] |
+| pyannote.audio | ⏳ avaliar | Catálogo com várias vozes, após autorização de acesso ao Community-1 | [[pyannote-audio]] |
 
 **Redes sociais, regra de concorrência:** Metricool, Windsor.ai e Buffer se sobrepõem. Use um para métricas (Metricool) e um para postar (Buffer, já integrado ao 05-Editor).
 

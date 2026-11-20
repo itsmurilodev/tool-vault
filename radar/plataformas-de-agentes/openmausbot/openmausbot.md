@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/radar, radar/plataformas-de-agentes, agentes, bots, open-source]
 status: ativo
-atualizado: 2026-11-15
+atualizado: 2026-11-19
 # radar (lido por gerar-indices.py e por agentes)
 radar: testar
 categoria: plataformas-de-agentes
@@ -22,7 +22,7 @@ pre_requisito: "claude ou codex instalado e logado; nível de aprovação trocad
 ## O que é
 
 - Repositório [`milind-soni/OpenMausBot`](https://github.com/milind-soni/OpenMausBot), **Apache-2.0** (exceto a pasta `enterprise/`), criado em 2026-08-11 como alternativa aberta ao [[grok-bot]].
-- Números de 2026-11-15 (API do GitHub): ~22,9 mil estrelas, ~282 contribuidores, release `v0.1.158` de 2026-11-14. O autor fez ~6,1 mil commits e o segundo, ~780: é **projeto de um mantenedor principal**, ainda em `0.x`, com release quase diária.
+- Números de 2026-11-19 (API do GitHub): ~25,7 mil estrelas (eram ~22,9 mil em 2026-11-15), ~282 contribuidores em 2026-11-15, release `v0.1.171` de 2026-11-19. O autor fez ~6,1 mil commits e o segundo, ~780: é **projeto de um mantenedor principal**, ainda em `0.x`, com release quase diária.
 - Arquitetura: um app Electron (macOS, Windows, Ubuntu; app de celular pareado) e um *harness* local em `127.0.0.1:8799` que roda os CLIs `claude`, `codex`, `grok` e `cursor-agent` com as **suas** assinaturas, sem proxy no meio. Transcrições, chaves e eventos ficam em `~/.openmausbot`.
 - Cada bot tem modelo, personalidade, memória e skills. Os **canais** (Trabalho, Pessoal, um por projeto) têm transcrição, instruções compartilhadas, **pasta de trabalho** e lista de bots próprias.
 
@@ -82,4 +82,5 @@ pre_requisito: "claude ou codex instalado e logado; nível de aprovação trocad
 
 ## Fontes
 
+- Reel de @igao.ia (instagram.com/reel/DfyQxjBPL9V), lido em 2026-11-19: confirma o mesmo projeto (computador por bot, memória, integrações, tarefas agendadas, vários bots). Não traz informação nova sobre aprovação ou custo.
 - [README](https://github.com/milind-soni/OpenMausBot) e docs do repositório (`approval-levels.md`, `files.md`, `cursor.md`, `analytics.md`), mais a API do GitHub para licença, estrelas, contribuidores e release. Lidos em 2026-11-15.
