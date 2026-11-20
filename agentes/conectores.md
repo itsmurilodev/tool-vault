@@ -14,7 +14,7 @@ Conector é a embalagem de produto para um **servidor MCP remoto**. MCP (Model C
 
 ## O fato que muda a decisão de segurança
 
-**Conector remoto roda na infraestrutura da Anthropic, não na sua máquina.** Ao conectar, é o servidor da Anthropic que abre a conexão com o serviço — não o seu notebook. Isso vale em claude.ai, Desktop e mobile.
+**Conector remoto não passa pela sua máquina.** Ao conectar, é a infraestrutura da Anthropic que abre a conexão com o servidor MCP remoto — não o seu notebook; o servidor MCP em si roda no provedor do conector. Isso vale em claude.ai, Desktop e mobile.
 
 Consequências práticas:
 

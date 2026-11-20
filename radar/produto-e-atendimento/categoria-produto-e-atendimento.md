@@ -40,6 +40,8 @@ flowchart TD
 | Chatwoot | ⏳ avaliar | Antes de começar o inbox do AsyncHub: entra no ADR | [[chatwoot]] |
 | Cal.diy | ✅ adotar, como referência | Ao implementar ou depurar horários e fuso no Encaixe | [[cal-diy]] |
 | Ever Gauzy | ⏳ avaliar, como referência | Ao especificar pipeline, propostas e faturamento do AsyncHub | [[ever-gauzy]] |
+| NFS-e pelo Emissor Nacional | ⏳ avaliar | Demanda medida de NFS-e entre clientes de serviço do BizManager; provedor ou certificado da Async + procuração do cliente, sem PFX de cliente no servidor; Jurídico antes de dado real | [[nfse-emissor-nacional]] |
+| Calculadora RTC da Receita (CBS/IBS/IS e DANFSe) | ⏳ avaliar | Quando o BizManager ou a Async emitir NFS-e e precisar do grupo IBS/CBS ou do PDF oficial; não para 'imposto estimado' | [[calculadora-rtc-receita]] |
 
 ## 🔗 Relacionados
 

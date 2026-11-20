@@ -1,13 +1,13 @@
 ---
 titulo: "Metricool — gestor de redes com MCP oficial (Instagram, TikTok e YouTube no mesmo lugar)"
-resumo: "Analíticas e agendamento de Instagram, TikTok e YouTube com MCP oficial no diretório do Claude; MCP liberado no plano Free (30 dias de histórico). Testar para preencher as métricas D+1/D+7 do 05-Editor."
+resumo: "Analíticas e agendamento de Instagram, TikTok e YouTube com MCP oficial no diretório do Claude; MCP liberado no plano Free (30 dias de histórico). Adotada no 05-Editor para as métricas D+1/D+7: coletas das três redes desde 2026-11-14."
 tipo: referencia
 dominio: radar
 tags: [murilo/radar, radar/marketing-e-conteudo, redes-sociais, mcp, metricas]
 status: ativo
-atualizado: 2026-11-13
+atualizado: 2026-11-20
 # radar (lido por gerar-indices.py e por agentes)
-radar: testar
+radar: adotar
 categoria: marketing-e-conteudo
 natureza: plataforma
 quando_usar: "Coletar métricas D+1 e D+7 dos posts do 05-Editor nas três redes (Instagram, TikTok, YouTube) sem copiar número à mão, somente leitura pelo MCP."
@@ -17,7 +17,9 @@ pre_requisito: "Instagram como conta Profissional (Criador ou Empresa) e as trê
 
 # Metricool
 
-> **Radar: 🧪 testar.** É a opção que resolve a dor já registrada no 05-Editor (nenhum post tem métricas) com custo zero e um só conector para as três redes.
+> **Radar: ✅ adotar** (promovida pelo Murilo em 2026-11-20). Resolve a dor registrada no 05-Editor (nenhum post tinha métricas) com custo zero e um só conector para as três redes.
+>
+> **Uso real comprovado:** o Social Media do 05-Editor coleta Instagram, TikTok e YouTube pela Metricool desde 2026-11-14 (`Editor/social/coletas/2026-11-1{4,5,7}_metricool_{instagram,tiktok,youtube}.json`, mais `2026-11-14_metricool_melhores-horarios.md`), citada em `.orquestra/agents/social-media.md`. O Diretor Edição confirmou em 2026-11-20 que não houve falha de métrica por Reel que justificasse o Windsor.ai.
 
 ## O que é
 

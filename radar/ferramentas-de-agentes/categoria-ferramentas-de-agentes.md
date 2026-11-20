@@ -63,6 +63,7 @@ flowchart LR
 | RTK | ⏳ avaliar | Terminal ruidoso depois dos controles nativos, com medição de tokens e recuperação do log bruto | [[rtk]] |
 | Graphify | ⏳ avaliar | Codebase acima de ~30 mil linhas | [[graphify]] |
 | Graphiti | ⏳ avaliar | Agente com memória de longo prazo (ex.: copiloto do AsyncHub) | [[graphiti]] |
+| CLI-Anything | ⏳ avaliar | GUI sem interface adequada, com código, SDK ou documentação acessível, operada sempre pelo agente; software fechado segue no roadmap | [[cli-anything]] |
 | Craft Anything | ⏳ avaliar | Migrar site legado de cliente que é dono dele (Clean room); nunca clonar terceiro | [[craft-anything]] |
 | github-issue-creator | ⏳ avaliar | Triagem de bugs de terceiros tomando tempo | [[github-issue-creator]] |
 | agent-browser | ⛔ evitar | Playwright cobre melhor | [[agent-browser]] |

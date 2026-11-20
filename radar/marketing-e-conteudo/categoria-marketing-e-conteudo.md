@@ -41,11 +41,13 @@ flowchart TD
 | OpenSEO | ⏳ avaliar | Projeto de SEO ou AEO com escopo (ex.: Hamidi) | [[openseo]] |
 | VoiceStudio | ⏳ avaliar | Narração ou dublagem com a sua voz ou com modelo de licença comercial | [[voicestudio]] |
 | Open Higgsfield | ⛔ evitar | Nunca. Use o serviço oficial com a sua chave guardada. | [[open-higgsfield]] |
-| Metricool | 🧪 testar | Métricas D+1/D+7 de Instagram, TikTok e YouTube pelo MCP, plano Free | [[metricool]] |
+| Metricool | ✅ adotar | Métricas D+1/D+7 de Instagram, TikTok e YouTube pelo MCP, plano Free; em uso no 05-Editor desde 2026-11-14 | [[metricool]] |
 | Windsor.ai | 🧪 testar | Métricas por Reel do Instagram (pulo em 3 s, tempo médio, envios); concorre com a Metricool | [[windsor-ai]] |
 | instagram-agent-skill | ⏳ avaliar | Referência de método (auditoria e pesquisa de virais), sem instalar | [[instagram-agent-skill]] |
 | Repli | ⛔ evitar | Não serve para criador: é bot de DM para vendas B2B | [[repli]] |
 | Remotion | ✅ adotar | Motor de render do Fluxo 1 do 05-Editor (vídeo em React) | [[remotion]] |
+| UniFace | ⏳ avaliar | Biblioteca Python de rosto (detecção, rastreio, blur); pesos com licença mista; biometria sensível | [[uniface]] |
+| raea | ⏳ avaliar | Motor de render na GPU (Rust + Bevy), API tipo Remotion, licença FSL; concorre com o Remotion, jovem demais | [[raea]] |
 | HyperFrames | ⏳ avaliar | Avulso com motion graphics; concorre com o Remotion | [[hyperframes]] |
 | claude-virality-skill | ⏳ avaliar | Checklist de gancho 0–3 s para avulso de tech (TESTE no 05-Editor) | [[claude-virality-skill]] |
 | master-skills | ⏳ avaliar | Referência de revisão de EDL; não instalar | [[master-skills]] |
