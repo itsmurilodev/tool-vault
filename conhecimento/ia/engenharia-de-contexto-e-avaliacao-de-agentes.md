@@ -68,7 +68,7 @@ Post original: "How we built our multi-agent research system", Anthropic, **13 d
 - **Onde não serve, segundo a própria Anthropic:** domínios em que todos os agentes precisam do mesmo contexto, e "a maioria das tarefas de código tem menos partes realmente paralelizáveis que pesquisa".
 - **Veredito sobre o relatório:** os números estão citados certos e o relatório até avisa para não extrapolar. O erro é de uso: a tabela final ainda dá "Multiagentes: Alta*" para desenvolvimento. Para código, o próprio post é argumento **contra** multiagente por padrão.
 
-**"Towards a Science of Scaling Agent Systems"** (arXiv 2512.08296, dez/2025): o relatório fala em "estudo do Google sobre 180 configurações". O resumo atual diz **260 configurações**, 6 benchmarks, 5 arquiteturas e 3 famílias de modelo, com variação de **+80,8%** (raciocínio financeiro decomponível) a **−70,0%** (planejamento sequencial) contra o agente único, e que arquiteturas sem verificação centralizada propagam mais erro. A afiliação ao Google é [PROVÁVEL] (autores do Google Research na lista), não conferida. A conclusão que importa confere: **depende da estrutura da tarefa**.
+**"Towards a Science of Scaling Agent Systems"** (arXiv 2512.08296, dez/2025): o relatório fala em "estudo do Google sobre 180 configurações". **Os dois números existem, em versões diferentes** (reconferido em 2026-11-26): a v1 do artigo (dez/2025) e o post do Google Research (28/01/2026) dizem **180 configurações e 4 benchmarks** (Finance-Agent +81%, PlanCraft −70%); a v3 (abr/2026, a atual) diz **260 configurações, 6 benchmarks**, 5 arquiteturas e 3 famílias de modelo, com variação de **+80,8%** (raciocínio financeiro decomponível) a **−70,0%** (planejamento sequencial) contra o agente único, e que arquiteturas sem verificação centralizada propagam mais erro. Cite sempre a versão. A afiliação ao Google Research está **confirmada** pelo post do próprio Google. A conclusão que importa confere: **depende da estrutura da tarefa**. Detalhes e as demais fontes sobre orquestração em [[validacao-de-orquestrador-de-agentes]].
 
 ## 🧠 6. Custo por tarefa aprovada (e orquestração adaptativa)
 
@@ -125,6 +125,7 @@ Conferido na documentação oficial (code.claude.com, 2026-11-26):
 
 - [[prompt-engineering]] · [[prompt-com-cenarios-de-verificacao]] · [[correcao-de-bug-com-agentes]] · [[pstack-verificacao]] · [[orquestradores-de-agentes]]
 - [[promptfoo]] · [[langfuse]] · [[adr-001-observabilidade]]
+- [[validacao-de-orquestrador-de-agentes]] (Smart Zone, multiagente, protocolo de teste T01–T20) · [[benchmarks-e-harness-de-agentes]]
 - Skill [prompt-engineering-agente](../../agentes/skills/prompt-engineering-agente/SKILL.md)
 
 ## 📚 Fontes

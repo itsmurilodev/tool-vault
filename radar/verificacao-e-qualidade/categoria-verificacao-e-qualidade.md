@@ -73,4 +73,5 @@ flowchart TD
 - [[skills-de-qualidade-de-codigo]]: comparação da pilha de skills de qualidade do reel.
 - [[pstack-verificacao]]: o par de skills de verificação, em detalhe.
 - [[qualidade-automatizada]]: lint, código morto, testes no CI.
+- [[benchmarks-e-harness-de-agentes]]: Inspect AI, Harbor, Terminal-Bench, SWE-bench Pro e MAST para validar um orquestrador.
 - Voltar ao [[catalogo-do-radar]] · [[como-usar-o-radar]]
