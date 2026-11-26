@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/radar, radar/marketing-e-conteudo, open-source, voz, conteudo]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-26
 # radar (lido por gerar-indices.py e por agentes)
 radar: avaliar
 categoria: marketing-e-conteudo
@@ -38,10 +38,20 @@ pre_requisito: "Conferir a licença de cada modelo no Model Manager do app antes
 2. No Model Manager, escolha um modelo com licença comercial e registre qual foi usado.
 3. Guarde o consentimento de qualquer voz clonada que não seja a sua.
 
+## Cruzamento com a pesquisa de 2026-11-26
+
+Os relatórios de 2026-11-26 não citam o VoiceStudio. Eles tratam de [[kokoro-tts]] e [[elevenlabs]] e sugerem a troca "ElevenLabs → Kokoro". O que isso muda aqui:
+
+- **Kokoro roda dentro do VoiceStudio.** O motor MLX-Audio (Apple Silicon) do VoiceStudio inclui o Kokoro (`docs/engines/README.md`, lido em 2026-11-26). Para narrar à mão, o VoiceStudio basta; a biblioteca Kokoro só faz sentido para gerar voz **por código**. Não monte os dois para o mesmo trabalho.
+- **Licença em camadas, de novo.** Os pesos do Kokoro são Apache-2.0, mas a fonética do pt-BR passa pelo espeak-ng (GPL-3.0). É o mesmo cuidado de "cada modelo tem licença própria" desta ficha.
+- **Dados atuais** (`gh api`, 2026-11-26): 118.796 estrelas (eram 106 mil), AGPL-3.0, push no mesmo dia.
+- **Anel mantido em avaliar:** nenhum fluxo atual usa voz sintética.
+
 ## Ver também
 
-- [[open-source-self-hosted-triagem]] · [[categoria-marketing-e-conteudo]]
+- [[open-source-self-hosted-triagem]] · [[kokoro-tts]] · [[elevenlabs]] · [[categoria-marketing-e-conteudo]]
 
 ## Fontes
 
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (seção *License & responsible use*)
+- [debpalash/VoiceStudio `docs/engines/README.md`](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/README.md): motores, inclusive Kokoro via MLX-Audio (lido em 2026-11-26)

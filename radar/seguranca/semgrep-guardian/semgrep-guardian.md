@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/engenharia, ferramentas, seguranca, qualidade-de-codigo, ia]
 status: ativo
-atualizado: 2026-08-27
+atualizado: 2026-11-20
 # radar (lido por gerar-indices.py e por agentes)
 radar: adotar
 categoria: seguranca
@@ -102,6 +102,16 @@ Validação obrigatória: execute o mesmo scan após as correções para garanti
 * **Não Substitui Testes Dinâmicos**: O Semgrep faz análise estática; ele não substitui testes funcionais e de fluxo com [[qualidade-automatizada]] (Playwright / Vitest).
 
 ---
+
+## ✅ Uso real (2026-11-20)
+
+Dois projetos testaram o Semgrep CLI (`uvx semgrep scan --metrics=off`), sempre numa cópia do código em `/tmp`, em modo relatório:
+
+- **BizManager** (QA do Diretor BizManager, diff dos ajustes jurídicos de cobrança): `--no-git-ignore` com `p/default`, `p/javascript`, `p/owasp-top-ten` e `p/sql-injection` em `services/billing`, controllers e routes. 5 s, 203 regras, 46 arquivos, **0 achados**, 0 erros. Veredito: adotar antes do Revisor em mudanças de cobrança, autenticação e rotas. Use `--no-git-ignore` para incluir arquivos ainda não commitados.
+- **ERP Dias do Canto** (Mestre Docanto, cópia sem `.env`, `storage`, `vendor` e `!docs`, apagada depois): `p/php`, `p/react`, `p/javascript`, `p/secrets` e `p/owasp-top-ten` em 3.453 arquivos. Na 1ª passada houve 88 estouros de tempo nos controllers PHP grandes; refeito com **`--timeout 60`**, 0 achados em PHP. Saíram 4 avisos de `dangerouslySetInnerHTML`: 3 falsos positivos (já sanitizados) e 1 a confirmar no front. `p/secrets` não achou nada. Veredito: adotar como passo do Revisor DDC, na cópia local, antes da entrega.
+- **Limite observado:** as regras genéricas não cobrem os invariantes de cada projeto (no ERP: guard do portal, `menu.api`, `mysqli` fora de `ConexaoBancoDados`); isso pede regras próprias.
+
+Evidência: relatório do ERP em `/Users/murilo/Orquestra/Shared/ddc/relatorios/2026-11-20-tool-vault-triagem-e-semgrep.md`; saída do BizManager em `/tmp/qa_semgrep2.json` (temporário).
 
 ## 🔗 Ver também
 

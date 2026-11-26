@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Marketing & Conteúdo"
-resumo: "Página-guia das ferramentas de SEO e produção de conteúdo: OpenSEO (dado de SEO pago por uso) e VoiceStudio (voz local) entram com projeto definido; Open Higgsfield é descartado por licença e risco. Métricas de redes sociais: Metricool em teste (MCP grátis para as três redes), Windsor.ai como alternativa paga."
+resumo: "Página-guia das ferramentas de SEO e produção de conteúdo: OpenSEO (dado de SEO pago por uso) e VoiceStudio (voz local) entram com projeto definido; Open Higgsfield é descartado por licença e risco. Métricas de redes sociais: Metricool em teste (MCP grátis para as três redes), Windsor.ai como alternativa paga. Vídeo: FFmpeg, whisper.cpp e yt-dlp registrados como já em uso no 05-Editor; Remotion segue o único motor."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/marketing-e-conteudo, categoria, marketing]
 status: ativo
-atualizado: 2026-11-14
+atualizado: 2026-11-26
 ---
 
 # Marketing & Conteúdo
@@ -54,10 +54,31 @@ flowchart TD
 | WhisperX | 🧪 testar | Segunda medição em borda de fala contestada no Editor | [[whisperx]] |
 | PySceneDetect | ⛔ evitar | Manter FFmpeg. Reavaliar com cortes anotados e falhas do filtro atual | [[pyscenedetect]] |
 | pyannote.audio | ⏳ avaliar | Catálogo com várias vozes, após autorização de acesso ao Community-1 | [[pyannote-audio]] |
+| FFmpeg + FFprobe | ✅ adotar | Processamento e inspeção de mídia do 05-Editor (ingestão, loudness, cortes, cor) | [[ffmpeg]] |
+| whisper.cpp | ✅ adotar | Transcrição local do 05-Editor (whisper-cli + VAD Silero) | [[whisper-cpp]] |
+| yt-dlp | ✅ adotar | Metadados de posts próprios e perfis públicos e referência pública para estudo, sem login; Termos das redes proíbem automação | [[yt-dlp]] |
+| Parakeet | 🧪 testar | Segunda transcrição em clipes onde o Whisper erra (parakeet-cli do whisper.cpp) | [[parakeet]] |
+| Faster-Whisper | ⏳ avaliar | Worker de transcrição em GPU NVIDIA; concorre com o whisper.cpp | [[faster-whisper]] |
+| OpenTimelineIO | ⏳ avaliar | EDL que precise ir e voltar de DaVinci/Premiere/Final Cut | [[opentimelineio]] |
+| Auto-Editor | ⛔ evitar | Corta por volume; o 05-Editor já corta pausa por VAD | [[auto-editor]] |
+| GSAP | ⏳ avaliar | Animação dentro de composição HyperFrames ou no site, quando CSS não basta | [[gsap]] |
+| Lemo-Opuscar | ⏳ avaliar | Referência de direção de arte para avulso aprovado; não embutir em produto | [[lemo-opuscar]] |
+| Vox-Style Video Skill | ⏳ avaliar | Referência de explicativo estilo colagem, só se o HyperFrames entrar em teste | [[vox-style-video-skill]] |
+| OneTake | ⏳ avaliar | Filme de lançamento de produto da Async, só com licença Pro | [[onetake]] |
+| Claude Animation Base | ⏳ avaliar | Mascote próprio da Async/OpenBot em vídeo; nunca com o Clawd | [[claude-animation-base]] |
+| gbro-collage-broll | ⛔ evitar | Parado desde julho, modelo padrão desligado | [[gbro-collage-broll]] |
+| Kokoro TTS | ⏳ avaliar | Narração pt-BR gerada por código, depois de teste de audição; no app, use o VoiceStudio | [[kokoro-tts]] |
+| ElevenLabs | ⏳ avaliar | Voz premium paga por cliente, quando Kokoro e VoiceStudio perderem no teste de audição | [[elevenlabs]] |
+| HeyGen (avatares) | ⏳ avaliar | Vídeo com apresentador virtual ou tradução labial pago por cliente, com consentimento | [[heygen]] |
+| Podcastfy | ⏳ avaliar | Áudio conversado recorrente gerado por código para produto ou cliente | [[podcastfy]] |
+| MusicGen (AudioCraft) | ⛔ evitar | Nunca em material publicado: pesos CC BY-NC | [[musicgen]] |
+| Upscayl | ⏳ avaliar | Imagem de cliente pequena sem original melhor; em trabalho pago, só modelo de licença comercial | [[upscayl]] |
+| Postiz | ⛔ evitar | Redundante com Buffer (postar) e Metricool (medir) | [[postiz]] |
 
 **Redes sociais, regra de concorrência:** Metricool, Windsor.ai e Buffer se sobrepõem. Use um para métricas (Metricool) e um para postar (Buffer, já integrado ao 05-Editor).
 
 ## 🔗 Relacionados
 
+- Comparações: [[motores-de-video-por-codigo]] (Remotion × HyperFrames × raea × GSAP) · [[transcricao-local-comparativo]] (whisper.cpp × WhisperX × Parakeet × Faster-Whisper)
 - [[aeo-geo-otimizacao-para-ia]] · [[open-source-self-hosted-triagem]]
 - Voltar ao [[catalogo-do-radar]] · [[como-usar-o-radar]]

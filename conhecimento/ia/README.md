@@ -6,6 +6,7 @@ Teoria de IA e prompt que vale para qualquer modelo. O que a IA **executa** (ski
 
 <!-- INICIO:INDICE (gerado por scripts/gerar-indices.py — não editar à mão) -->
 
+- [Engenharia de contexto e avaliação de agentes — o que vale e o que está exagerado](engenharia-de-contexto-e-avaliacao-de-agentes.md) — Conferência na fonte de três relatórios de 2026-11-26: Prompting 101 (o bloco de prefill não funciona mais desde o Claude 4.6), contexto como ponteiro, structured outputs, prompt caching (números conferem), o '90,2%' multiagente (pesquisa, não código, e 15× tokens), custo por tarefa aprovada e os comandos do Claude Code (/goal, /loop, /schedule, /run, /verify, /run-skill-generator existem).
 - [Geração de UI e de app por IA — os três níveis](geracao-de-ui-por-ia.md) — Os três níveis — instalar componente, gerar componente, gerar app — com risco e reversibilidade de cada um.
 
 ### Conceitos

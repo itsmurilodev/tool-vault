@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/radar, radar/verificacao-e-qualidade, skills, revisao]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-20
 # radar (lido por gerar-indices.py e por agentes)
 radar: avaliar
 categoria: verificacao-e-qualidade
@@ -49,6 +49,10 @@ Regras principais:
 1. Rode a skill sobre a branch e peça **só a lista de achados**.
 2. Aceite ou recuse cada um. O que for fora de escopo vira issue.
 3. Coloque as regras mecânicas da skill no CI, em vez de depender do LLM: arquivo acima de 1.000 linhas, `any` e `as` (Biome, Knip, `tsc --strict`).
+
+## Uso real (2026-11-20)
+
+- **BizManager** (Revisor do Diretor BizManager, só relatório, ~8 min): no `billingService.js` (704 → 808 linhas), com ESLint de comparação. Apontou a complexidade do webhook subindo de 48 para 58, uma dependência circular entre `billingService` e `billingRefundService` e garantias duplicadas. Úteis como sugestão estrutural, mas **nenhum bloqueio próprio**: os 7 bloqueios da entrega vieram da revisão de dinheiro e concorrência. Veredito: continuar testando, só em modo relatório, em PR grande ou módulo perto de 1.000 linhas. Evidência: `/Users/murilo/Orquestra/Shared/Transfers/c6661b47-be8e-482b-a16b-79fc1cb155d8/REPORT.md`.
 
 ## Ver também
 

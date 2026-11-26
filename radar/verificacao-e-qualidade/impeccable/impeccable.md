@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/engenharia, ferramentas, frontend, design-system, ui, ia]
 status: ativo
-atualizado: 2026-08-27
+atualizado: 2026-11-26
 # radar (lido por gerar-indices.py e por agentes)
 radar: adotar
 categoria: verificacao-e-qualidade
@@ -87,10 +87,32 @@ npx impeccable detect src/components/
 
 ---
 
+---
+
+## Cruzamento com a pesquisa de 2026-11-26
+
+O relatório "Ferramentas e arquitetura de agentes de IA" (seção 01) analisa o Impeccable junto com as skills do Emil Kowalski e a Taste Skill. Conferido em 2026-11-26 via `gh api` e README de `pbakaus/impeccable`:
+
+| Afirmação do relatório | Confere? |
+| --- | --- |
+| Projeto open source de Paul Bakaus | Confere. ~117 mil estrelas, 7.024 forks, ~68 contribuidores, criado em 2025-11-16, release `skill-v4.11.1` em 2026-11-26. |
+| Licença Apache 2.0 | Confere. |
+| "Não é um design system nem uma ferramenta completa de auditoria de acessibilidade" | Confere, e corrige o título desta ficha: o README se apresenta como "design vocabulary for your coding agent", não como design system. Contraste e texto pequeno só são checados ao escanear a página renderizada (URL), não no JSX. |
+| init, critique/audit, polish/bolder/typeset, detect/hooks | Confere. **Números desta ficha desatualizados:** hoje são **62 regras determinísticas** (eram 59) e **24 comandos** (eram 23). O detector tem saída `--json`, `--github` e `--sarif` para CI, e um *design hook* que escaneia cada arquivo de UI que o agente edita (Claude Code, Cursor, Codex e outros). |
+| "Sem LLM, sem chave de API" no detector | Confere. Detalhe novo: o detector roda um binário próprio que vem junto ou é baixado uma vez para `~/.impeccable/bin/`. |
+| Fluxo briefing → implementação → detecção → refinamento → Playwright, Lighthouse, axe-core | Concordo: o Impeccable não substitui teste de acessibilidade nem de desempenho. |
+| Veredito "testar e adotar seletivamente como skill principal de frontend" | Coerente com o `adotar` daqui. O anel não muda. |
+| Alternativas: Anthropic Frontend Design, Taste Skill, UI UX Pro Max | A Taste Skill concorre no mesmo pedido: ver [[taste-skill]] (evitar). As skills do Emil complementam no refinamento de movimento: [[emil-kowalski-skills]] (avaliar). |
+
+**Duas cópias do Impeccable ativas ao mesmo tempo.** O `~/.agents/.skill-lock.json` registra a skill oficial `impeccable` (origem `pbakaus/impeccable`, instalada em 2026-09-22, pasta real em `~/.claude/skills/impeccable` com `agents/`, `reference/` e `scripts/`), e o vault tem a `impeccable-ui` (resumo próprio, que ainda fala em 59 regras). As duas têm descrição de disparo ampla para UI. O `pre_requisito` desta ficha cita só a `impeccable-ui`. Decisão pendente para o Murilo (não alterei nada): manter uma das duas como a que dispara sozinha. A oficial é a que recebe as 62 regras e o hook; a do vault fica congelada no que foi resumido.
+
+Fontes: [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) (metadados, README e releases, lidos em 2026-11-26) · `~/.agents/.skill-lock.json` (lido em 2026-11-26).
+
 ## 🔗 Ver também
 
 * [[tokens-css]] — tokens visuais oficiais da Async Studio.
 * [heuristicas-nielsen](../../../agentes/skills/heuristicas-nielsen/SKILL.md) — heurísticas de usabilidade para front-end.
 * [[bibliotecas-de-ui]] — diretrizes sobre bibliotecas de componentes e Tailwind.
 * [[adocao-de-ferramenta]] — portão de adoção técnica.
+* [[taste-skill]] · [[emil-kowalski-skills]] · [[categoria-verificacao-e-qualidade]] · [[catalogo-do-radar]]
 

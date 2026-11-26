@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/radar, radar/marketing-e-conteudo, video]
 status: ativo
-atualizado: 2026-11-20
+atualizado: 2026-11-26
 # radar (lido por gerar-indices.py e por agentes)
 radar: avaliar
 categoria: marketing-e-conteudo
@@ -74,9 +74,30 @@ pre_requisito: "Mac Apple Silicon (ou Linux/Windows com GPU DirectX 12/Vulkan), 
 - **Dependência de uma pessoa:** copyright de Shane Murphy; 8 contribuidores; risco de abandono ou mudança de licença é real num projeto novo.
 - **ADR:** não encontrei ADR em `empresa/produtos/` sobre motor de render que conflite; a decisão vigente é a do `PLANO.md` do 05-Editor (Remotion). [INCERTO]: não reli os ADRs agora.
 
+## Cruzamento com a pesquisa de 2026-11-26
+
+A seção 2.4 do relatório "8 ferramentas" dá ao raea prioridade **ALTA** e manda "testar em projetos pequenos" e "criar um vídeo piloto de 30–60 segundos e comparar tempo de produção e qualidade com Remotion". **Isso contradiz o vault**: o gatilho desta ficha é o render do Remotion virar gargalo **medido** no Fluxo 1 (ou um avulso com 3D pesado), e nenhuma das duas coisas aconteceu. O relatório não traz benchmark nem dor nova; é consolidação sem teste. A própria lista de usos dele ("fábrica de vídeos técnicos com roteiro JSON, templates 9:16") é o papel que o Remotion já cumpre.
+
+**O anel continua `avaliar`.** O projeto cresceu, mas continua com release diária e RC várias vezes por dia, o oposto do critério "semanas sem RC" desta ficha.
+
+### Pesquisa de 2026-11-26 × fonte primária
+
+| Afirmação do relatório | Confere? | Valor verificado (fonte, 2026-11-26) |
+| --- | --- | --- |
+| Versão 0.1.10 | Confere | `v0.1.10` publicada em 2026-11-26 11:32 UTC, depois de `v0.1.10-rc1` a `rc6` entre 25 e 26/11 (`gh api .../releases`). A versão fixa sugerida acima (`RAEA_VERSION=0.1.8`) ficou duas versões atrás; num teste, fixar a estável do dia e registrar qual foi. |
+| Licença FSL-1.1-ALv2, restrição a uso concorrente, vira Apache-2.0 depois | Confere | `LICENSE` ("Functional Source License, Version 1.1, ALv2 Future License"); GitHub mostra `NOASSERTION`. Correto também o "engine gratuita não equivale a open source irrestrito". |
+| "Engine grátis" | Confere | Ver preços acima (lidos em 2026-11-20; não reli em 2026-11-26). |
+| Renderização em GPU, timeline, 3D, skills para agentes | Confere | README e instalador (que copia skills para `~/.claude/skills`, ver "Como usar"). "Inspeção de frames": o `raea check` acima é o mais próximo. |
+| Filmes de exemplo em `shinyobjectz/raea-films` | Confere | Repositório existe: 17 estrelas, Apache-2.0, push em 2026-11-23. |
+| "GPU e compatibilidade Windows/macOS precisam de teste" | Confere, incompleto | Também roda em Linux x86_64 (glibc 2.39 + AVX); Windows é "o menos testado" segundo o README. |
+| Prioridade ALTA, piloto contra o Remotion | **Não confere com o vault** | Ver acima. |
+| Estrelas e contribuidores (a ficha dizia ~2,8 mil e 8) | Atualizado | 5.275 estrelas, 422 forks, 12 contribuidores, push em 2026-11-26. Quase dobrou em 6 dias. |
+
+Comparação entre os motores: [[motores-de-video-por-codigo]].
+
 ## Ver também
 
-- [[remotion]] · [[hyperframes]] · [[categoria-marketing-e-conteudo]] · [[catalogo-do-radar]]
+- [[remotion]] · [[hyperframes]] · [[motores-de-video-por-codigo]] · [[categoria-marketing-e-conteudo]] · [[catalogo-do-radar]]
 
 ## Fontes
 
@@ -84,3 +105,5 @@ pre_requisito: "Mac Apple Silicon (ou Linux/Windows com GPU DirectX 12/Vulkan), 
 - [raea.io/install](https://raea.io/install): script do instalador, lido sem executar (2026-11-20)
 - [kumanday/media-tooling `docs/RAEA.md`](https://github.com/kumanday/media-tooling/blob/main/docs/RAEA.md): benchmark de terceiro e limites do piloto (2026-11-20)
 - `05-Editor/remotion/src/*.tsx`: imports usados hoje (lidos em 2026-11-20)
+- [github.com/shinyobjectz/raea](https://github.com/shinyobjectz/raea): `gh api` (estrelas, releases v0.1.10 e RCs, contribuidores) e `LICENSE` (lidos em 2026-11-26); [shinyobjectz/raea-films](https://github.com/shinyobjectz/raea-films) (2026-11-26)
+- Relatório "Pesquisa tecnológica — 8 ferramentas", seção 2.4 (2026-11-26, consolidação sem teste)

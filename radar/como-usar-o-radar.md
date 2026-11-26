@@ -41,7 +41,7 @@ radar/
 │       └── <item>.md              ← FICHA: frontmatter de decisão + corpo
 ```
 
-Categorias: `verificacao-e-qualidade` · `fluxo-com-agentes` · `plataformas-de-agentes` · `performance-web` · `produto-e-atendimento` · `produtividade` · `marketing-e-conteudo` · `ferramentas-de-agentes` · `seguranca` · `infraestrutura`.
+Categorias: `verificacao-e-qualidade` · `fluxo-com-agentes` · `plataformas-de-agentes` · `performance-web` · `produto-e-atendimento` · `produtividade` · `marketing-e-conteudo` · `ferramentas-de-agentes` · `seguranca` · `infraestrutura` · `vendas-e-prospeccao`.
 
 **Ficha** é toda nota do radar que tem o campo `radar` no frontmatter. Campos de decisão, que o agente pode ler sem abrir o corpo:
 

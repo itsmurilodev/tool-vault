@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Ferramentas de agentes"
-resumo: "Página-guia do que o agente usa para ler e agir: documentação atualizada (Context7), economia de contexto (Caveman, RTK), mapa do código (Graphify), memória (Graphiti), navegador (Playwright, agent-browser), padrão de UI (Skill UI) e criação de issue. Inclui o risco de auto-instalar skills (find-skills)."
+resumo: "Página-guia do que o agente usa para ler e agir: documentação atualizada (Context7), economia de contexto (Caveman, RTK), mapa do código (Graphify), memória (Graphiti), navegador (Playwright, agent-browser), padrão de UI (Skill UI) e criação de issue. Inclui o risco de auto-instalar skills (find-skills). Acesso à web (Agent Reach, TinyFish) e mapas de código (Floorplan) têm notas comparativas próprias."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/ferramentas-de-agentes, categoria, agentes]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-26
 ---
 
 # Ferramentas de agentes
@@ -68,6 +68,14 @@ flowchart LR
 | github-issue-creator | ⏳ avaliar | Triagem de bugs de terceiros tomando tempo | [[github-issue-creator]] |
 | agent-browser | ⛔ evitar | Playwright cobre melhor | [[agent-browser]] |
 | find-skills (auto-instalação de skills) | ⛔ evitar | Nunca pelo agente; só o humano pesquisando | [[find-skills]] |
+| Agent Reach | ⏳ avaliar | Pesquisa repetida em que WebFetch, gh e yt-dlp falham de forma medida; só canais públicos, versão fixa, usuário isolado | [[agent-reach]] |
+| TinyFish | ⏳ avaliar | Agente em backend que precise de busca/leitura por API; escolher um entre TinyFish, Tavily e Exa | [[tinyfish]] |
+| Cherry Studio | ⏳ avaliar | Comparar modelos lado a lado para uma feature, ou testar MCP de terceiro isolado | [[cherry-studio]] |
+| Floorplan | ⏳ avaliar | Mapa legível e Health check de app de cliente desconhecido (ERP Dias do Canto); no Orquestra o mapa é o Graphify | [[floorplan]] |
+| Kensaku | ⏳ avaliar | Busca por conteúdo em PDF escaneado, print ou .docx fora de repo | [[kensaku]] |
+| BAMA | ⏳ avaliar | Só se for construir app nativo de macOS em Swift | [[bama]] |
+| sand3d | ⏳ avaliar | Só com pedido real de configurador ou ativo 3D | [[sand3d]] |
+| Vane (ex-Perplexica) | ⛔ evitar | Agentes já pesquisam com fonte; projeto parado desde abr/2026 | [[vane]] |
 
 ## 🧭 Como decidir
 
@@ -83,5 +91,6 @@ flowchart TD
 
 ## 🔗 Relacionados
 
+- Comparações: [[acesso-web-para-agentes]] (busca, crawl, navegador, SERP) · [[mapas-de-codigo-para-agentes]] (Floorplan, Graphify, Understand Anything, Gitleaks…)
 - [[categoria-plataformas-de-agentes]] (onde o agente roda) · [[categoria-verificacao-e-qualidade]]
 - Voltar ao [[catalogo-do-radar]] · [[como-usar-o-radar]]

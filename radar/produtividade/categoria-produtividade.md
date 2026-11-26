@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Produtividade"
-resumo: "Página-guia das ferramentas de uso pessoal e de gestão: OpenWhispr (ditado) e Cap (gravação de tela) para usar já; AppFlowy, OpenProject e Mailflare (e-mail no domínio) só com gatilho, porque somariam ao que você já tem."
+resumo: "Página-guia das ferramentas de uso pessoal e de gestão: OpenWhispr (ditado) e Cap (gravação de tela) para usar já; AppFlowy, OpenProject e Mailflare (e-mail no domínio) só com gatilho, porque somariam ao que você já tem. Lote de 2026-11-26: Plane, Penpot, Anarlog, Inbox Zero e Buzz só com gatilho; Handy e SiYuan descartados por redundância."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/produtividade, categoria]
 status: ativo
-atualizado: 2026-11-19
+atualizado: 2026-11-26
 ---
 
 # Produtividade
@@ -42,6 +42,13 @@ flowchart TD
 | AppFlowy | ⏳ avaliar | Só se decidir sair do Notion | [[appflowy]] |
 | OpenProject | ⏳ avaliar | Só se um cliente exigir Gantt ou horas | [[openproject]] |
 | Mailflare | ⏳ avaliar | Só se a Async precisar de várias caixas @dominio sem pagar Workspace; teste num domínio secundário | [[mailflare]] |
+| Plane | ⏳ avaliar | Só se o orquestrador ou um cliente precisar de estado de tarefa fora do GitHub Issues; concorre com o OpenProject | [[plane]] |
+| Penpot | ⏳ avaliar | Projeto com etapa de design de tela e revisão por não-dev, sem Figma | [[penpot]] |
+| Anarlog | ⏳ avaliar | Reuniões de requisito recorrentes em que a transcrição do OpenWhispr não basta; com consentimento | [[anarlog]] |
+| Inbox Zero | ⏳ avaliar | Triagem de e-mail com tempo medido que filtros não resolvem; nunca revender (licença) | [[inbox-zero]] |
+| Buzz | ⏳ avaliar | Legenda SRT/VTT de arquivo avulso fora do 05-Editor que o OpenWhispr não cobre | [[buzz]] |
+| Handy | ⛔ evitar | Redundante com o OpenWhispr; trocar só se ele falhar | [[handy]] |
+| SiYuan | ⛔ evitar | Redundante com o vault em Markdown + Git; guarda em JSON | [[siyuan]] |
 
 ## 🔗 Relacionados
 

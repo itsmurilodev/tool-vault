@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [radar/marketing-e-conteudo]
 status: ativo
-atualizado: 2026-11-19
+atualizado: 2026-11-26
 radar: testar
 categoria: marketing-e-conteudo
 natureza: ferramenta
@@ -56,9 +56,17 @@ Usar primeiro o Whisper atual no clipe inteiro e em um recorte com contexto do p
 - Neste piloto o peso PyTorch público baixado tinha **1.262.122.456 bytes**. A resolução para os dois venvs tinha um teto estimado de **303,85 MB de wheels** pela metadata do PyPI. Total da ordem de **1,57 GB de download**, sem conta nem token. Foi baixado só o peso necessário, não os formatos duplicados do repositório do modelo.
 - Seis alinhamentos de 5 s em **0,88–1,82 s** cada após carga em **0,55 s**. Pico do processo **1.883 MiB**. O venv de WhisperX ocupou cerca de 1,0 GiB, sem o modelo e o cache. Verificado neste Mac para recortes. Transcrição integral pelo faster-whisper, diarização por pyannote e ocupação em lotes longos ficaram fora do ensaio. Nada de instalação global e nenhum áudio enviado.
 
+## Cruzamento com a pesquisa de 2026-11-26
+
+Os relatórios `relatorio_edicao_video_ia`, `Relatorio_HyperFrames_Agentes_IA` e `Pesquisa_Tecnica_Video_as_Code` citam o WhisperX como complemento do Whisper ("alinhamento e diarização; mais configuração", prioridade Alta, ação "Testar"; "utilizar WhisperX se a precisão temporal das legendas justificar a complexidade").
+
+- **Confere:** repositório `m-bain/whisperX`, BSD-2-Clause; usa faster-whisper para transcrever e alinhamento wav2vec2; diarização via pyannote. Dados via `gh api` em 2026-11-26: 25,7 mil estrelas, ~120 contribuidores, push em 2026-11-21, última release ainda **v3.8.6 (2026-05-25)**, a mesma testada aqui.
+- **Coerente com esta ficha:** "testar" e "só se a precisão temporal justificar" é o que o ensaio do vid09 já fez. A pesquisa não sabia do teste nem da armadilha medida (o alinhador encaixa palavra inventada).
+- **Não muda o anel.** Continua **testar** como segunda medição de borda; a transcrição segue no [[whisper-cpp]]. Para segunda opinião de **texto**, a nova ficha [[parakeet]] (via `parakeet-cli`, já instalado) é mais barata que o WhisperX completo com faster-whisper. Ver [[transcricao-local-comparativo]].
+
 ## Ver também
 
-- [[pyannote-audio]] · [[pyscenedetect]] · [[categoria-marketing-e-conteudo]] · [[catalogo-do-radar]]
+- [[pyannote-audio]] · [[pyscenedetect]] · [[whisper-cpp]] · [[parakeet]] · [[transcricao-local-comparativo]] · [[categoria-marketing-e-conteudo]] · [[catalogo-do-radar]]
 
 ## Fontes
 

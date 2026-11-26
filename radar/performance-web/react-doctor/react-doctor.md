@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/engenharia, ferramentas, frontend, react, qualidade-de-codigo, performance, ia]
 status: ativo
-atualizado: 2026-08-28
+atualizado: 2026-11-20
 # radar (lido por gerar-indices.py e por agentes)
 radar: adotar
 categoria: performance-web
@@ -140,6 +140,11 @@ jobs:
 * **[[app-asynchub]]**: Garante que tabelas de dados dinâmicas e formulários complexos mantenham estabilidade de referências em hooks e performance fluida.
 
 ---
+
+## ✅ Uso real (2026-11-20)
+
+- **BizManager** (QA do Diretor BizManager, numa cópia em `/tmp`): `npx react-doctor@latest src/pages/Settings -y --no-telemetry`. 2 s, 13 avisos em 12 arquivos. Verdadeiros: complexidade (5), `button-has-type` (3), `no-autofocus` (2), lazy state (1) e **um handler assíncrono sem proteção contra clique duplo num botão de cobrança**, que foi para correção. Falso positivo intencional: `flushSync` na impressão do recibo. Veredito: adotar por tela alterada, no QA.
+- Evidência: `/tmp/qa_react_doctor.log` (temporário). Use `--no-telemetry`.
 
 ## 🔗 Ver também
 

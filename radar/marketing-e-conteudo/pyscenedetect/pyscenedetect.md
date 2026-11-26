@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [radar/marketing-e-conteudo]
 status: ativo
-atualizado: 2026-11-19
+atualizado: 2026-11-26
 radar: evitar
 categoria: marketing-e-conteudo
 natureza: ferramenta
@@ -49,9 +49,18 @@ O Whisper atual gera tempos de palavras nos mesmos recortes. Nenhuma marcação 
 - Licença BSD 3-Clause, compatível com uso comercial com os avisos de licença. Python e OpenCV são dependências separadas.
 - Venv headless funcionou sem conta e ficou em **94 MiB no disco**. Os dois maiores wheels baixados pelo `uv` foram OpenCV (24,6 MiB) e NumPy (5,3 MiB), além de quatro pacotes menores. Nenhum modelo baixado.
 
+## Cruzamento com a pesquisa de 2026-11-26
+
+O `relatorio_edicao_video_ia` põe o PySceneDetect entre as "ferramentas complementares" ("detecta mudanças de planos; menos útil em plano fixo", prioridade Alta) e, na tabela final, com ação **"Testar"**; a arquitetura sugerida usa "FFmpeg + Whisper + SceneDetect" no pré-processamento.
+
+- **Confere:** `Breakthrough/PySceneDetect`, BSD-3-Clause; detectores de mudança de plano. Dados via `gh api` em 2026-11-26: 5,7 mil estrelas, ~63 contribuidores, última release **v0.7.3 (2026-11-08)**, a mesma testada aqui.
+- **"Menos útil em plano fixo":** confere com o ensaio (o Content marcou candidatos falsos nos trechos isolados do vid09).
+- **Não confere com o vault:** "Testar" com prioridade Alta. O teste já foi feito e o FFmpeg (`scene` 0,30) achou o mesmo corte de controle. A pesquisa não sabia do ensaio nem que o [[ffmpeg]] já está adotado no Editor.
+- **Não muda o anel.** Continua **evitar** a troca, com o mesmo gatilho de reavaliação (conjunto de cortes anotados em que o FFmpeg falhe). O [[auto-editor]], citado junto como "sobreposição com FFmpeg", também ficou em evitar.
+
 ## Ver também
 
-- [[whisperx]] · [[categoria-marketing-e-conteudo]] · [[catalogo-do-radar]]
+- [[whisperx]] · [[ffmpeg]] · [[auto-editor]] · [[categoria-marketing-e-conteudo]] · [[catalogo-do-radar]]
 
 ## Fontes
 

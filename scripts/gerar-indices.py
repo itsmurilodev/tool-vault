@@ -88,6 +88,7 @@ ROTULOS = {
     "ferramentas-de-agentes": "Ferramentas de agentes",
     "seguranca": "Segurança",
     "infraestrutura": "Infraestrutura",
+    "vendas-e-prospeccao": "Vendas & Prospecção",
 }
 
 IGNORADOS = ("modelos/", ".obsidian/", "scripts/")

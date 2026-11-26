@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Fluxo com agentes"
-resumo: "Página-guia das práticas para trabalhar com agentes de código: prompt com cenários de verificação, processo de correção de bug, captura de erros virando issue e dono por feature como documento. Inclui a ordem de adoção, porque cada prática depende da anterior."
+resumo: "Página-guia das práticas para trabalhar com agentes de código: prompt com cenários de verificação, processo de correção de bug, captura de erros virando issue e dono por feature como documento. Inclui a ordem de adoção, porque cada prática depende da anterior. Superpowers e Ralph Loop ficam fora (redundância e loop sem limite)."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/fluxo-com-agentes, categoria, processo]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-26
 ---
 
 # Fluxo com agentes
@@ -50,6 +50,8 @@ flowchart LR
 | Correção de bug (reproduzir → corrigir → provar → revisar) | 🧪 testar | Bug não óbvio, reportado por usuário ou pelo tracker | [[correcao-de-bug-com-agentes]] |
 | Dono por feature como documento no repositório | 🧪 testar | Junto com o `verify-<app>`: feature map com "onde mora no código" | [[bots-donos-de-feature]] |
 | Captura de erros → issue → agente | ⏳ avaliar | Usuários reais gerando erro, ou triagem manual tomando tempo | [[captura-de-erros-para-agentes]] |
+| Superpowers | ⛔ evitar | Redundante com pstack; ler verification-before-completion como referência | [[superpowers]] |
+| Ralph Loop | ⛔ evitar | Não usar; /goal com condição verificável ou Stop hook com script | [[ralph-loop]] |
 
 ## 🧭 Regras que valem para todas
 
@@ -60,6 +62,7 @@ flowchart LR
 
 ## 🔗 Relacionados
 
+- [[engenharia-de-contexto-e-avaliacao-de-agentes]] (loop de verificação, custo por tarefa aprovada, recursos do Claude Code)
 - Plataformas para rodar isso: [[categoria-plataformas-de-agentes]]
 - Verificação e qualidade: [[categoria-verificacao-e-qualidade]]
 - Voltar ao [[catalogo-do-radar]] · [[como-usar-o-radar]]

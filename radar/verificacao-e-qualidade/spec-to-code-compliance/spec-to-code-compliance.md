@@ -5,7 +5,7 @@ tipo: referencia
 dominio: radar
 tags: [murilo/engenharia, ferramentas, seguranca, auditoria, testes, ia]
 status: ativo
-atualizado: 2026-08-27
+atualizado: 2026-11-20
 # radar (lido por gerar-indices.py e por agentes)
 radar: adotar
 categoria: verificacao-e-qualidade
@@ -80,6 +80,12 @@ Gere o relatório em spec-compliance/REPORT.md com a matriz de alinhamento.
 * **[[clean-code]]**: Garante que o código auditado seja mantido limpo e sustentável.
 
 ---
+
+## ✅ Uso real (2026-11-20)
+
+- **BizManager** (Revisor do Diretor BizManager, diff dos ajustes jurídicos de cobrança, ~9 min): matriz de 28 requisitos (contrato da API + cláusulas A1–A5 do parecer jurídico), 16 totalmente atendidos. Achou lacunas reais: a escolha do pagamento tardio sem retentativa de e-mail, o cancelamento manual sem o mesmo motivo do automático e pagamentos anteriores à migration sem direito de desistência. Veredito: adotar antes de dizer "pronto" em mudança guiada por contrato ou parecer. Evidência: `/Users/murilo/Orquestra/Shared/Transfers/c6661b47-be8e-482b-a16b-79fc1cb155d8/REPORT.md`.
+- **Faculdade** (Me. Grau, só leitura, Aula 15 de Desenvolvimento para Web contra o enunciado e a folha do professor, ~3 min): 27 de 32 itens (84%); achou sozinho a contradição conhecida e um risco novo (a API dependia de uma coluna contraditória). Veredito: adotar antes de toda entrega. Evidência: `/Users/murilo/Orquestra/Shared/validacoes/faculdade/VALIDACAO-FERRAMENTAS.md`.
+- **Cuidado aprendido:** o resultado é relatório. Na Faculdade, as "correções" foram aplicadas por engano na pasta de um trabalho já entregue e precisaram ser restauradas; a correção segue o fluxo normal, nunca em algo entregue.
 
 ## 🔗 Ver também
 

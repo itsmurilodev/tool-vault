@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Verificação & Qualidade"
-resumo: "Página-guia da categoria: como provar que o código do agente funciona (verify-<app>) e como mantê-lo enxuto e legível (ponytail para quanto escrever, clean-code para nomes, revisão rígida só em relatório, regras mecânicas no CI)."
+resumo: "Página-guia da categoria: como provar que o código do agente funciona (verify-<app>) e como mantê-lo enxuto e legível (ponytail para quanto escrever, clean-code para nomes, revisão rígida só em relatório, regras mecânicas no CI). Evals de LLM (Promptfoo, DeepEval, Ragas) só quando houver LLM em produção; skills de design além do Impeccable em avaliar ou fora."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/verificacao-e-qualidade, categoria]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-26
 ---
 
 # Verificação & Qualidade
@@ -44,6 +44,11 @@ flowchart LR
 | Impeccable (59 regras de UI) | ✅ adotar | Ao gerar, editar ou auditar UI, para tirar a "cara de IA" | [[impeccable]] |
 | Spec to Code Compliance | ✅ adotar | Validar entrega contra SPEC, PRD ou requisito de cliente | [[spec-to-code-compliance]] |
 | Thermo-nuclear review | ⏳ avaliar | PR grande ou módulo perto de 1.000 linhas, só em relatório | [[thermo-nuclear-review]] |
+| Promptfoo | ⏳ avaliar | LLM em produção ou prompt de agente regredindo; eval na stack TS | [[promptfoo]] |
+| DeepEval | ⏳ avaliar | Projeto Python com agente em produção; não junto do Promptfoo | [[deepeval]] |
+| Ragas | ⏳ avaliar | Primeira feature de RAG: medir se o contexto recuperado é o certo | [[ragas]] |
+| Skills do Emil Kowalski | ⏳ avaliar | Refinar movimento de componente interativo pronto, depois do Impeccable | [[emil-kowalski-skills]] |
+| Taste Skill | ⛔ evitar | Redundante com o Impeccable; rever só se ele falhar numa landing page | [[taste-skill]] |
 
 ## 🧭 Como decidir
 
@@ -64,6 +69,7 @@ flowchart TD
 
 ## 🔗 Análises da categoria
 
+- Método de avaliação e contexto de agentes: [[engenharia-de-contexto-e-avaliacao-de-agentes]]
 - [[skills-de-qualidade-de-codigo]]: comparação da pilha de skills de qualidade do reel.
 - [[pstack-verificacao]]: o par de skills de verificação, em detalhe.
 - [[qualidade-automatizada]]: lint, código morto, testes no CI.

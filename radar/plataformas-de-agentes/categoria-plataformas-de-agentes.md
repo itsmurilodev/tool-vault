@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Plataformas de agentes"
-resumo: "Página-guia de onde e como os agentes rodam: worktree local, Claude Code na nuvem, claude-code-action no GitHub, orquestradores em duas camadas (mesa de trabalho: Maestri em teste, Orca em avaliação; bots assíncronos: OpenMausBot em teste, Grok Bot em avaliação) e o Cursor Cloud Agents, fora por redundância."
+resumo: "Página-guia de onde e como os agentes rodam: worktree local, Claude Code na nuvem, claude-code-action no GitHub, orquestradores em duas camadas (mesa de trabalho: Maestri em teste, Orca em avaliação; bots assíncronos: OpenMausBot em teste, Grok Bot em avaliação) e o Cursor Cloud Agents, fora por redundância. Frameworks (LangGraph em avaliar; CrewAI e AutoGen fora) e bots que concorrem com o OpenMausBot (Agentes Chat, Agent Autoloop, AnyModelBot)."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/plataformas-de-agentes, categoria, agentes]
 status: ativo
-atualizado: 2026-11-15
+atualizado: 2026-11-26
 ---
 
 # Plataformas de agentes
@@ -58,6 +58,12 @@ flowchart TD
 | OpenBot (CopilotKit) | ⏳ avaliar | Cliente que quer colegas de IA internos com política, aprovação e auditoria (white-label) | [[openbot-copilotkit]] |
 | OpenBot (Nightly Labs) | ⛔ evitar | Só se o OpenMausBot falhar, num VPS isolado e com licença comercial | [[openbot-nightly]] |
 | Grok Bot | ⏳ avaliar | Plano B do OpenMausBot: código delegado que precisa rodar com o Mac desligado | [[grok-bot]] |
+| Agentes Chat | ⏳ avaliar | Só se o OpenMausBot falhar em canal compartilhado, aprovação ou orçamento por agente; hoje, ler os ADRs | [[agentes-chat]] |
+| Agent Autoloop | ⏳ avaliar | Referência de desenho para o Orquestra; ferramenta só se o OpenMausBot falhar em tarefa por evento | [[agent-autoloop]] |
+| LangGraph | ⏳ avaliar | Backend de cliente com fluxo durável e aprovação humana; LangGraph.js | [[langgraph]] |
+| AnyModelBot | ⛔ evitar | Concorre com o OpenMausBot; paga por token e computer use automático | [[anymodelbot]] |
+| CrewAI | ⛔ evitar | Só manutenção de cliente que já usa; alternativa LangGraph | [[crewai]] |
+| AutoGen | ⛔ evitar | Arquivado; só para estudar padrões. Alternativa LangGraph | [[autogen]] |
 
 ## 🧭 Como decidir onde rodar
 

@@ -1,11 +1,11 @@
 ---
 titulo: "Categoria — Infraestrutura"
-resumo: "Página-guia dos serviços que sustentam os produtos: Supabase (base), Supabase Auth, Resend, PostHog e Sentry adotados ou em teste; Upstash, pgvector/Pinecone, Portless e SyncPay só com gatilho. Inclui a decisão em aberto PostHog vs Sentry (ADR-001)."
+resumo: "Página-guia dos serviços que sustentam os produtos: Supabase (base), Supabase Auth, Resend, PostHog e Sentry adotados ou em teste; Upstash, pgvector/Pinecone, Portless e SyncPay só com gatilho. Inclui a decisão em aberto PostHog vs Sentry (ADR-001). n8n, Langfuse e LibreTranslate só com gatilho; Exact fora."
 tipo: conceito
 dominio: radar
 tags: [murilo/radar, radar/infraestrutura, categoria, infra]
 status: ativo
-atualizado: 2026-11-09
+atualizado: 2026-11-26
 ---
 
 # Infraestrutura
@@ -58,6 +58,10 @@ flowchart TD
 | Banco vetorial (pgvector, Pinecone) | ⏳ avaliar | Feature de busca semântica definida | [[banco-de-dados-vetorial]] |
 | Portless | ⏳ avaliar | Vários serviços ou worktrees ao mesmo tempo | [[portless]] |
 | SyncPay | ⏳ avaliar | Produto passando a cobrar com Pix | [[sync-pay]] |
+| n8n | ⏳ avaliar | Integração recorrente entre serviços fora do código de um produto; cliente roda no servidor dele (licença SUL, não OSI) | [[n8n]] |
+| Langfuse | ⏳ avaliar | Feature com LLM em produção e pergunta de custo/qualidade; via OTel, coerente com o ADR-001 | [[langfuse]] |
+| LibreTranslate | ⏳ avaliar | Tradução de texto simples em volume com privacidade ou offline, e custo de LLM medido | [[libretranslate]] |
+| Exact | ⛔ evitar | Sem release; reavaliar na 1.0 com app nativo novo | [[exact]] |
 
 ## ⚠️ Decisão em aberto
 
