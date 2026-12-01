@@ -48,6 +48,7 @@ flowchart TD
 | Remotion | ✅ adotar | Motor de render do Fluxo 1 do 05-Editor (vídeo em React) | [[remotion]] |
 | HyperFrames | ⏳ avaliar | Avulso com motion graphics; concorre com o Remotion | [[hyperframes]] |
 | claude-virality-skill | ⏳ avaliar | Checklist de gancho 0–3 s para avulso de tech (TESTE no 05-Editor) | [[claude-virality-skill]] |
+| short-svg-claude | ⏳ avaliar | Short ou Reels em desenho SVG feito no Claude, com fatos conferidos; MP4 via captura de tela + ffmpeg | [[short-svg-claude]] |
 | master-skills | ⏳ avaliar | Referência de revisão de EDL; não instalar | [[master-skills]] |
 
 **Redes sociais, regra de concorrência:** Metricool, Windsor.ai e Buffer se sobrepõem. Use um para métricas (Metricool) e um para postar (Buffer, já integrado ao 05-Editor).
