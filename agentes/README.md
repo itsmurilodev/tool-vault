@@ -107,6 +107,7 @@ Formato de skill: [CLAUDE.md](../CLAUDE.md) (seção Convenções) e o modelo [s
 
 ### Regras
 
+- [Formatos de entrega que funcionaram com os agentes](regras/formatos-de-entrega.md) — Cinco formatos que o Murilo validou na prática: roteiro de vídeo por slide, tarefas do dia, aviso comercial diário, guia passo a passo para tarefa técnica sem experiência e resumo de rotina. Cada um com estrutura, regras e o que o agente deve conferir. *(rascunho)*
 - [Global Rules — comportamento padrão de agente](regras/global-rules.md) — Comportamento padrão do agente em qualquer projeto — o canônico de comportamento.
 - [Workspace Rules — regras locais de projeto](regras/workspace-rules.md) — Como e onde escrever regra específica de projeto.
 
