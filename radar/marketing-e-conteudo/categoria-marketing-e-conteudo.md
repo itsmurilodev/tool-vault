@@ -50,6 +50,7 @@ flowchart TD
 | raea | ⏳ avaliar | Motor de render na GPU (Rust + Bevy), API tipo Remotion, licença FSL; concorre com o Remotion, jovem demais | [[raea]] |
 | HyperFrames | ⏳ avaliar | Avulso com motion graphics; concorre com o Remotion | [[hyperframes]] |
 | claude-virality-skill | ⏳ avaliar | Checklist de gancho 0–3 s para avulso de tech (TESTE no 05-Editor) | [[claude-virality-skill]] |
+| short-svg-claude | ⏳ avaliar | Short ou Reels em desenho SVG feito no Claude, com fatos conferidos; MP4 via captura de tela + ffmpeg | [[short-svg-claude]] |
 | master-skills | ⏳ avaliar | Referência de revisão de EDL; não instalar | [[master-skills]] |
 | WhisperX | 🧪 testar | Segunda medição em borda de fala contestada no Editor | [[whisperx]] |
 | PySceneDetect | ⛔ evitar | Manter FFmpeg. Reavaliar com cortes anotados e falhas do filtro atual | [[pyscenedetect]] |
